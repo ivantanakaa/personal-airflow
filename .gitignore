@@ -1,0 +1,18 @@
+# Airflow specific
+logs/
+plugins/
+airflow.cfg
+unittests.cfg
+airflow.db
+.airflow_db_initialised
+
+# Docker/System
+.env
+.DS_Store
+postgres-db-volume/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
